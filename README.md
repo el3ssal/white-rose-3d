@@ -1,4 +1,4 @@
-# White Rose 3D 🌹
+# White Rose 3D 🤍
 
 An interactive white rose rendered in 3D in the browser. Drag to rotate, scroll or pinch to zoom.
 
@@ -22,7 +22,7 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-# وردة بيضاء 3D 🌹
+# وردة بيضاء 3D 🤍
 
 وردة بيضاء تفاعلية مرسومة ثلاثي الأبعاد في المتصفح. اسحب للتدوير، وكبّر بالعجلة أو باللمس.
 
