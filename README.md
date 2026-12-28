@@ -10,11 +10,7 @@ A single self-contained `index.html` using [Three.js](https://threejs.org/) (loa
 
 ## Run locally
 
-Open `index.html` in any modern browser, or serve the folder:
-
-```bash
-python3 -m http.server
-```
+Just open `index.html` in any modern browser — it's a single HTML file, no server needed. Or use the live site above.
 
 ## License
 
