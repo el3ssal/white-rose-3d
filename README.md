@@ -6,7 +6,7 @@ An interactive white rose rendered in 3D in the browser. Drag to rotate, scroll 
 
 ## How it works
 
-A single self-contained `index.html` using [Three.js](https://threejs.org/) (loaded from the cdnjs CDN) to build the rose from geometry — no build step, no backend, no tracking.
+A single `index.html` using [Three.js](https://threejs.org/) (loaded from the cdnjs CDN, so it needs internet for that library) to build the rose from geometry — no build step, no backend, no tracking. Click for a sparkle; it slowly auto-orbits when you leave it alone.
 
 ## Run locally
 
